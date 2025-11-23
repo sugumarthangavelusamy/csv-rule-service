@@ -1,0 +1,4 @@
+department,specificationName1,specificatonValue1,SpecificationOperation1,specificationName2,specificatonValue2,SpecificationOperation2,resultedValue
+music,genre,rock,equals,year,2000,greater_than,classic_rock
+movies,genre,action,equals,rating,8,greater_than,blockbuster
+electronics,type,phone,equals,brand,apple,equals,iphone
